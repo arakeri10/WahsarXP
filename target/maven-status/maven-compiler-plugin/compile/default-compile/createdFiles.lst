@@ -1,0 +1,8 @@
+fr\wahsarcraft\wahsarxp\commands\SAOXpReset.class
+fr\wahsarcraft\wahsarxp\commands\SAOXpView.class
+fr\wahsarcraft\wahsarxp\commands\SAOXpGive.class
+fr\arakeri10\wahsarx\WahsarX.class
+fr\wahsarcraft\wahsarxp\manager\json\JSONManager.class
+fr\wahsarcraft\wahsarxp\commands\SAOXpRemove.class
+fr\wahsarcraft\wahsarxp\manager\player\JoinListener.class
+fr\wahsarcraft\wahsarxp\WahsarCraftXP.class

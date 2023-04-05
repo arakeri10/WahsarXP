@@ -1,0 +1,23 @@
+name: WahsarXP
+version: '1.0'
+main: fr.arakeri10.wahsarxp.WahsarXP
+api-version: 1.16
+authors: [ Arakeri10 ]
+description: Plugin WahsarXP
+commands:
+  saoxpgive:
+    description: Give WahsarXP
+    usage: /<command> type player amount
+    permission: wahsarxp.exp.give
+  saoxpremove:
+    description: Remove WahsarXP
+    usage: /<command> type player amount
+    permission: wahsarxp.exp.remove
+  saoxpreset:
+    description: Reset WahsarXP
+    usage: /<command> player
+    permission: wahsarxp.exp.reset
+  saoxp:
+    description: View WahsarXP
+    usage: /<command>
+    permission: wahsarxp.exp.view
