@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/WahsarCraftXP.iml" filepath="$PROJECT_DIR$/WahsarCraftXP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/WahsarXP.iml" filepath="$PROJECT_DIR$/WahsarXP.iml" />
     </modules>
   </component>
 </project>

@@ -1,8 +1,9 @@
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\commands\SAOXpGive.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\commands\SAOXpView.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\WahsarCraftXP.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\commands\SAOXpReset.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\arakeri10\wahsarx\WahsarX.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\commands\SAOXpRemove.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\manager\player\JoinListener.java
-C:\Users\rapha\Desktop\WahsarXP\src\main\java\fr\wahsarcraft\wahsarxp\manager\json\JSONManager.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\manager\json\DataSerializer.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\WahsarXP.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\manager\player\Data.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\manager\player\JoinListener.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\commands\RemoveXp.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\commands\WahsarXPCommands.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\manager\json\JSONManager.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\commands\AddXp.java
+C:\Users\rapha\Desktop\WahsarCraft\Dev\Server\Plugin\WahsarXP\src\main\java\fr\arakeri10\wahsarxp\commands\ClearXP.java
