@@ -1,9 +1,0 @@
-fr\arakeri10\wahsarxp\commands\AddXp.class
-fr\arakeri10\wahsarxp\commands\RemoveXp.class
-fr\arakeri10\wahsarxp\manager\player\Data.class
-fr\arakeri10\wahsarxp\manager\json\DataSerializer.class
-fr\arakeri10\wahsarxp\commands\ClearXP.class
-fr\arakeri10\wahsarxp\manager\player\JoinListener.class
-fr\arakeri10\wahsarxp\commands\WahsarXPCommands.class
-fr\arakeri10\wahsarxp\manager\json\JSONManager.class
-fr\arakeri10\wahsarxp\WahsarXP.class
